@@ -1,0 +1,110 @@
+body{
+    margin:0;
+    font-family: 'Poppins', sans-serif;
+    font-family: 'Segoe UI', sans-serif;
+    background-image: url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+/* normal text */
+p, li{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+}
+
+.cv{
+    max-width: 820px;
+    margin: 40px auto;
+    background: rgba(255,255,255,0.93);
+    padding: 35px 40px;
+    border-radius: 14px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.30);
+}
+
+/* header */
+.header{
+    text-align: center;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #eee;
+}
+
+.header h1{
+    margin:0;
+    font-size: 32px;
+    color:#3b49df;
+    letter-spacing: 1px;
+    font-family: 'Playfair Display', serif;
+}
+
+.header p{
+    margin:6px 0;
+    color:#555;
+    font-size: 15px;
+    font-family: 'Playfair Display', serif;
+}
+
+/* section titles */
+.section-title{
+    font-size: 20px;
+    color:#3b49df;
+    margin-top:30px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+     font-family: 'Poppins', sans-serif;
+     font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.section-title i{
+    color:#6a11cb;
+    font-family: 'Playfair Display', serif;
+}
+
+p{
+    line-height: 1.8;
+    color:#333;
+    font-size: 15px;
+    text-align: justify;
+    font-family: 'Playfair Display', serif;
+}
+
+ul{
+    padding-left: 20px;
+    margin-top: 8px;
+}
+
+ul li{
+    margin:7px 0;
+    color:#333;
+    font-size: 15px;
+    font-family: 'Playfair Display', serif;
+}
+
+/* skills list */
+.skills li{
+    list-style: none;
+    padding:6px 0;
+}
+
+.skills li::before{
+    content:"✓ ";
+    color:#3b49df;
+    font-weight:bold;
+}
+
+hr{
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 10px 0 15px;
+}
+
+.small{
+    color:#666;
+    font-size:14px;
+}
